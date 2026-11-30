@@ -1,0 +1,11 @@
+# Projetos e recursos de estudo
+
+> Portal de projetos públicos de estudo e tecnologia.
+
+## Numerologia Cabalística e Hermética
+- [Calculadora](https://erikasrcastro.github.io/numerologia-cabalistica/): mapa gratuito com cálculos locais.
+- [Guia de cálculo](https://erikasrcastro.github.io/numerologia-cabalistica/como-calcular-numerologia-cabalistica/)
+- [Biblioteca de interpretações](https://erikasrcastro.github.io/numerologia-cabalistica/significado-dos-numeros/)
+- [Índice de conteúdo para agentes](https://erikasrcastro.github.io/numerologia-cabalistica/llms.txt)
+- [Dados e execução local](https://erikasrcastro.github.io/numerologia-cabalistica/agentes/)
+- [Sitemap](https://erikasrcastro.github.io/numerologia-cabalistica/sitemap.xml)
